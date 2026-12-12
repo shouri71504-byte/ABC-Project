@@ -1,0 +1,2 @@
+{"step": 0, "loss": 10.912096738815308, "lr": 5.999999999999999e-06, "step_ms": 7990.78, "allocated_mb": 1567.562752, "reserved_mb": 5708.447744, "peak_mb": 5024.2688}
+{"step": 0, "abc_stats": {"n_total": 25731584, "n_8bit": 1294523, "n_4bit": 6444875, "n_2bit": 17992186, "pct_8bit": 5.030871787760909, "pct_4bit": 25.046553682820303, "pct_2bit": 69.92257452941878, "avg_bits": 2.803, "compression_ratio": 11.42, "high_thresh": 0.039143, "mid_thresh": 0.02069}}
